@@ -1,0 +1,18 @@
+{
+  "name": "smartleave-ai-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SmartLeave AI — MERN intelligent leave management",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "seed": "npm run seed --prefix server",
+    "test:server": "npm test --prefix server",
+    "docker:up": "docker compose up --build -d",
+    "docker:down": "docker compose down",
+    "docker:seed": "docker compose exec api node src/seed.js",
+    "dev:mongo": "docker compose up mongo -d",
+    "setup:server": "npm run setup-env --prefix server"
+  }
+}
